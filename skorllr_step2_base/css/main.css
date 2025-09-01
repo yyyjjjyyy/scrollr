@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; font-family: arial, sans-serif; }
+body { margin: 0; padding: 0; }
+
+.fixed-bg {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: fixed;   /* 한 화면 전부 차지. */
+    width: 100%;
+    height: 100%;
+    top:0;
+    left:0;
+    padding: 50px;
+   
+}
+
+#slide04{background:url(../img/stars.gif) top left/cover;}
+
+.slide-content{
+    width: 60%; margin: 0 auto;
+    color: #fff;
+    position: relative;     /* 포지션값 줘야 위치지정 가능 */
+}
+
+
+
+.status1,
+.status2 {
+    background-color: #fff7cc;
+    color: #ff5566;
+    position: fixed;
+    z-index: 90000;
+}
+
+.status1 {
+    right: 30px;
+    top: 30px;
+}
+
+.status2 {
+    left: 30px;
+    bottom: 30px;
+}

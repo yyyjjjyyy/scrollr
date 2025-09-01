@@ -1,0 +1,90 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'UhBeeSe_hyun';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_five@.2.0/UhBeeSe_hyun.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    }
+
+* { box-sizing: border-box; }
+html, body { 
+    height: 100%;
+   }
+
+body { margin: 0; padding: 0;}
+
+H2{
+    font-size: 30PX; 
+    width: 100%; 
+    padding: 50px 0;  
+    font-family: 'UhBeeSe_hyun','맑은 고딕', 'arial';
+    letter-spacing: 4px;
+    white-space: nowrap;
+}
+
+P{font-size: 20PX;  
+    width: 100%;  
+    font-family: 
+    'UhBeeSe_hyun','맑은 고딕', 'arial';
+} 
+
+
+.fixed-bg {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.slide-content {
+    width: 40%;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 60px;
+    position: relative;
+}
+
+#slide04 {
+    background: url('../img/stars.gif') top left;
+    background-size: cover;
+}
+
+.shuttle { margin-left: 20px; }
+
+/***** SLIDE NAVIGATION *******/
+.slide-nav {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    margin-left: -105px;
+    z-index: 9999;
+    width: 210px;
+}
+
+.slide-nav a {
+    display: block;
+    width: 100px;
+    height: 40px;
+    line-height: 40px;
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    float: left;
+    margin-right: 10px;
+    border: 1px solid #fff;
+}
+
+.slide-nav a:last-child {
+    margin-right: 0;
+}
